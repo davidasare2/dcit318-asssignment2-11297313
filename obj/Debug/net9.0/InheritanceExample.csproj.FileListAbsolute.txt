@@ -1,0 +1,14 @@
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\bin\Debug\net9.0\InheritanceExample.exe
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\bin\Debug\net9.0\InheritanceExample.deps.json
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\bin\Debug\net9.0\InheritanceExample.runtimeconfig.json
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\bin\Debug\net9.0\InheritanceExample.dll
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\bin\Debug\net9.0\InheritanceExample.pdb
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\InheritanceExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\InheritanceExample.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\InheritanceExample.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\InheritanceExample.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\InheritanceExample.dll
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\refint\InheritanceExample.dll
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\InheritanceExample.pdb
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\InheritanceExample.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Documents\Desktop\dcit318-assignment2-11297313\InheritanceExample\obj\Debug\net9.0\ref\InheritanceExample.dll
